@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: txtai
-  version: "9.15.0"
+  version: "9.16.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/txtai-${{ version }}.tar.gz
-  sha256: 3e4388898646c21fea008015884563ccec139e5096791fce34cbfd9e4992b9a5
+  sha256: 5f19321b2781e6a0b3353e2211e653296e12281b2727db2fefe6b9df937ae572
 
 build:
   number: 0
